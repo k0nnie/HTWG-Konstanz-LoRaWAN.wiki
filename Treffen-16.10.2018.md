@@ -1,6 +1,6 @@
 ## Gateway
 ### 1. Selbst bauen
-- Lora Shield + Raspberry Pi [Anleitung](https://www.instructables.com/id/Use-Lora-Shield-and-RPi-to-Build-a-LoRaWAN-Gateway/) - nur **Single Channel**!
+- Lora Shield + Raspberry Pi + Arduino MEGA [Anleitung](https://www.instructables.com/id/Use-Lora-Shield-and-RPi-to-Build-a-LoRaWAN-Gateway/) - nur **Single Channel**!
 - [LoRa Concentrator Board](https://shop.imst.de/wireless-modules/lora-products/8/ic880a-spi-lorawan-concentrator-868-mhz), BeagleBone oder Raspberry Pi [Anleitung](https://www.thethingsnetwork.org/docs/gateways/start/build.html), Kosten ca. 119€ + Steuer + 7,90€ Versand für Concentrator Board
 
 ### 2. Fertigen Gateway bestellen
