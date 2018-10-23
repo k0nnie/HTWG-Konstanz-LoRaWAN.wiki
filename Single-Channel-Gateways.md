@@ -22,6 +22,6 @@
 [Teil 3](https://www.thethingsnetwork.org/forum/t/single-channel-gateway-part-3/11546)  
 
 [¹]: Downlink Support wird benötigt für OTAA und Adaptive Data Rate.  
-[²]: https://de.wikipedia.org/wiki/Frequenzumtastung.  
-[³]: https://www.thethingsnetwork.org/docs/gateways/start/single-channel.html.  
-[⁴]: https://www.thethingsnetwork.org/forum/t/the-future-of-single-channel-gateways/6590.
+[²]: https://de.wikipedia.org/wiki/Frequenzumtastung  
+[³]: https://www.thethingsnetwork.org/docs/gateways/start/single-channel.html  
+[⁴]: https://www.thethingsnetwork.org/forum/t/the-future-of-single-channel-gateways/6590
