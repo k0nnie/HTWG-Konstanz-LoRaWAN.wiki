@@ -20,3 +20,4 @@ https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-g
 
 ## Sonstiges
 - [Degree Thesis: LoRaWAN Gateway and IoT Low-Cost Mote Prototype](http://wpd.ugr.es/~jorgenavarro/thesis/2017_TFG_AngelGuzmanMartinez.pdf)
+- [Building a private LoRa network](https://os.mbed.com/docs/v5.8/tutorials/LoRa-tutorial.html)
