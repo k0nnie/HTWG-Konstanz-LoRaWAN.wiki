@@ -21,9 +21,9 @@ Rak831
 * Operating Temperature -40°C to +85°C
 
 ### Preisvergleich
-Preis Rak831 141$ ~ 123€ (mit shipping) - allerdings scheint die Lieferung nur über AliExpress (ein chinesischerShop) zu erfolgen, was unter umständen längere Wartezeiten bedeutet.
+Preis Rak831 141$ ~ 123€ (mit shipping) - allerdings scheint die Lieferung nur über AliExpress (ein chinesischerShop) zu erfolgen. Die Lieferung soll 26-41 Tage dauern.
 
-Preis iC880A 119€ in verschiedenen Shops und derzeit auch auf Lager, daher vermutlich schnelle und unkomplizierte Lieferung
+Preis iC880A 119€ (+ca 8€ Versand) in verschiedenen Shops und derzeit auch auf Lager, daher vermutlich schnelle und unkomplizierte Lieferung
 
 ##Fazit
 zusammenfassend scheinen beide Boards für unsere Zwecke auszureichen, sind generell positiv bewertet und erfüllen den Zweck als Multi-Channel Gateway. Preislich gesehen gibt es keinen relevanten Unterschied, die Operating Temperature könnte ein Argument gegen iC880A sein, ansonsnten wäre das iC880 schneller und unkomplizierter zu beschaffen.
