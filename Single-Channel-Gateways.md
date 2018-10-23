@@ -4,11 +4,16 @@
 - Antenne
 - günstig: Kosten ca. 50€
 - einfach aufzubauen
-- kein downlink: downlink support is required for OTAA and for using Adaptive Data Rate
+- keine downlink messages: downlink support is required for OTAA and for using Adaptive Data Rate
 - keine FSK Modulation[¹]
 
+### How to build
+[Teil 1](https://www.thethingsnetwork.org/forum/t/single-channel-gateway-part-1/798/213)  
+[Teil 2](https://www.thethingsnetwork.org/forum/t/single-channel-gateway-part-2/5999)  
+[Teil 3](https://www.thethingsnetwork.org/forum/t/single-channel-gateway-part-3/11546)  
+
 ### SCG im Einsatz
-- als **Testsystem** durchaus brauchbar
+- als **Testsystem** durchaus brauchbar (Proof of concept, Node testing)
 - TTN: "We do not recommend starting to set up gateways by setting up single-channel gateways. Single-channel gateways are **not LoRaWAN-compliant and only offer poor coverage**. For this reason, we have chosen to hide single-channel gateways from our gateway map."[²]  
 - "Not officially supportes basically means that you **can't complain when it's not fully working**. However, our **backend can handle traffic from single channel gateways just fine**. How well it works depends mostly on the forwarder that you're running"[³]
 - "(...) less than 2% of the capacity of a real gateway"[³]
