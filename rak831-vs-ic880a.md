@@ -25,5 +25,5 @@ Preis Rak831 141$ ~ 123€ (mit shipping) - allerdings scheint die Lieferung nur
 
 Preis iC880A 119€ (+ca 8€ Versand) in verschiedenen Shops und derzeit auch auf Lager, daher vermutlich schnelle und unkomplizierte Lieferung
 
-##Fazit
+## Fazit
 zusammenfassend scheinen beide Boards für unsere Zwecke auszureichen, sind generell positiv bewertet und erfüllen den Zweck als Multi-Channel Gateway. Preislich gesehen gibt es keinen relevanten Unterschied, die Operating Temperature könnte ein Argument gegen iC880A sein, ansonsnten wäre das iC880 schneller und unkomplizierter zu beschaffen.
