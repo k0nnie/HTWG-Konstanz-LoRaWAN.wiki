@@ -7,6 +7,10 @@
 - keine downlink messages: downlink support is required for OTAA and for using Adaptive Data Rate
 - keine FSK Modulation[¹]
 
+### Sonstige Anleitungen mit verschiedener Hardware
+- [Single Channel LoRaWAN Gateway](https://github.com/hallard/single_chan_pkt_fwd)
+- [A DIY low-cost LoRa gateway](http://cpham.perso.univ-pau.fr/LORA/RPIgateway.html)
+
 ### How to build
 [Teil 1](https://www.thethingsnetwork.org/forum/t/single-channel-gateway-part-1/798/213)  
 [Teil 2](https://www.thethingsnetwork.org/forum/t/single-channel-gateway-part-2/5999)  
