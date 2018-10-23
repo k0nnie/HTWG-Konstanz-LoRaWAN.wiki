@@ -1,0 +1,15 @@
+https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-gibt-es-ein-marktuberblick-von-bjorn
+
+2 DIY Gateways:
+- IMST IC880a
+- RAK831
+
+
+- GL5712 LoRaWAN concentrator Module
+- RHF0M301 LoRaWAN Module
+
+1. Aufgabe: Single channel gateways (Konstanze)
+2. Aufgabe: 2 Concentrator Boards vergleichen (Max)
+3. Fertige Gateways vergleichen (Nicolai)
+
+--> jeweils Preise, Leistungsfähigkeit, Begründung warum nehmen/nicht nehmen
