@@ -14,5 +14,5 @@ https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-g
 
 --> jeweils Preise, Leistungsfähigkeit, Begründung warum nehmen/nicht nehmen
 
-### Weitere Idee für Sensoren
+## Weitere Idee für Sensoren
 - Parkplatz besetzt/frei (Sensor an Schranke)
