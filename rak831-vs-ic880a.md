@@ -8,7 +8,7 @@ Bei beiden Boards lassen sich auch durchweg positive Erfahrungsberichte finden.
 
 ## Spezifikationen
 In den wichtigen Spezifikationen sind beide Boards gleich, unterscheiden sich aber z.B. in den Pinouts und der Größe.
-###Im folgenden werden die Key Features aufgelistet:
+###vIm folgenden werden die Key Features aufgelistet:
 * basierend auf Semtech SX1301 Chipsatz
 * USB & SPI interface.
 * 8 channel
