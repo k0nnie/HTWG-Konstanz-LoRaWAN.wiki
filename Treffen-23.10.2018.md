@@ -2,7 +2,7 @@ https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-g
 
 2 DIY Gateways:
 - IMST IC880a
-- RAK831
+- RAK831  
 
 
 - GL5712 LoRaWAN concentrator Module
@@ -13,3 +13,6 @@ https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-g
 3. Fertige Gateways vergleichen (Nicolai)
 
 --> jeweils Preise, Leistungsfähigkeit, Begründung warum nehmen/nicht nehmen
+
+### Weitere Idee für Sensoren
+- Parkplatz besetzt/frei (Sensor an Schranke)
