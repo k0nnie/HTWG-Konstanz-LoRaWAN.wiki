@@ -16,3 +16,7 @@ https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-g
 
 ## Weitere Idee für Sensoren
 - Parkplatz besetzt/frei (Sensor an Schranke)
+
+
+## Sonstiges
+- [Degree Thesis: LoRaWAN Gateway and IoT Low-Cost Mote Prototype](http://wpd.ugr.es/~jorgenavarro/thesis/2017_TFG_AngelGuzmanMartinez.pdf)
