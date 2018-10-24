@@ -21,3 +21,13 @@ https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-g
 ## Sonstiges
 - [Degree Thesis: LoRaWAN Gateway and IoT Low-Cost Mote Prototype](http://wpd.ugr.es/~jorgenavarro/thesis/2017_TFG_AngelGuzmanMartinez.pdf)
 - [Building a private LoRa network](https://os.mbed.com/docs/v5.8/tutorials/LoRa-tutorial.html)
+
+
+## ToDos vom 24.10.
+- DIY Gateway Hardware Bestellliste erstellen und weitergeben
+- Mensaleitung kontaktieren
+- Proof of Concept mit 2 Nodes
+- TTN Schnittstelle und Daten, was kann man damit machen, wo werden Daten gespeichert (Applikationsserver TTN - wie kann man Daten davon abfragen)
+- TTN Sicherheitslösungen, Privatsphäre
+- Plan und Organisation insgesamt (wer macht was, Zeitplan, Abhängigkeiten -> Gantt-Chart)
+- wie werden Daten erhoben
