@@ -31,7 +31,8 @@ Konstanze:
 Steven und Konstanze:
 - Proof of Concept mit 2 Nodes
 
-TTN Registrieren und Auschecken / AppServer Research (Max und Nicolai):
+Max und Nicolai:  
+TTN Registrieren und Auschecken / AppServer Research:
 - TTN Schnittstelle und Daten, was kann man damit machen, wo werden Daten gespeichert (Applikationsserver TTN - wie kann man Daten davon abfragen)
 - wie werden Daten erhoben
 - TTN Sicherheitslösungen, Privatsphäre (wo und wie lang werden Daten gelagert)
