@@ -1,5 +1,3 @@
-https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-gibt-es-ein-marktuberblick-von-bjorn
-
 2 DIY Gateways:
 - IMST IC880a
 - RAK831  
@@ -43,3 +41,7 @@ Steven:
 
 ## Beschlüsse
 - Steven ist Projektleiter
+
+## Nützliche Links
+https://www.bjoerns-techblog.de/2018/10/paxcounter/
+https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-gibt-es-ein-marktuberblick-von-bjorn
