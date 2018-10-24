@@ -26,8 +26,16 @@ https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-g
 ## ToDos vom 24.10.
 - DIY Gateway Hardware Bestellliste erstellen und weitergeben
 - Mensaleitung kontaktieren
+
 - Proof of Concept mit 2 Nodes
+
+TTN Registrieren und Auschecken / AppServer Research:
 - TTN Schnittstelle und Daten, was kann man damit machen, wo werden Daten gespeichert (Applikationsserver TTN - wie kann man Daten davon abfragen)
-- TTN Sicherheitslösungen, Privatsphäre
-- Plan und Organisation insgesamt (wer macht was, Zeitplan, Abhängigkeiten -> Gantt-Chart)
 - wie werden Daten erhoben
+- TTN Sicherheitslösungen, Privatsphäre (wo und wie lang werden Daten gelagert)
+
+- Plan und Organisation insgesamt (wer macht was, Zeitplan, Abhängigkeiten -> Gantt-Chart, 3 Milestones: Gateway, Sensoren, AppServer)
+
+
+## Beschlüsse
+- Steven ist Projektleiter
