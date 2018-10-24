@@ -1,0 +1,12 @@
+## Hardware
+- 2 Lora Shields
+- Raspberry Pi 2 (mit Raspbian)
+- Arduino MEGA 2560
+- USB-Kabel
+- Antennen (868MHz)
+- Netzwerkkarte
+- Dupont Lines
+
+
+### Quelle
+[Use Lora Shield and RPi to Build a LoRaWAN Gateway](https://www.instructables.com/id/Use-Lora-Shield-and-RPi-to-Build-a-LoRaWAN-Gateway/)
