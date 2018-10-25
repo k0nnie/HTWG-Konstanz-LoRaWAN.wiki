@@ -43,5 +43,5 @@ Steven:
 - Steven ist Projektleiter
 
 ## Nützliche Links
-https://www.bjoerns-techblog.de/2018/10/paxcounter/  
+[Paxcounter – Wir zählen Leute](https://www.bjoerns-techblog.de/2018/10/paxcounter/)  
 https://www.thethingsnetwork.org/community/berlin/post/welche-lorawan-gateways-gibt-es-ein-marktuberblick-von-bjorn
