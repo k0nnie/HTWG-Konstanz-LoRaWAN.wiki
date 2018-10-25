@@ -13,3 +13,6 @@
 
 ### Dokumentation
 [LMIC Library für Arduino](https://github.com/matthijskooijman/arduino-lmic/blob/master/doc/LMiC-v1.5.pdf)
+
+### Nützliche Links
+[Lora Shield Intro von Dragino](http://wiki.dragino.com/index.php?title=Lora_Shield#INTRODUCTION)
