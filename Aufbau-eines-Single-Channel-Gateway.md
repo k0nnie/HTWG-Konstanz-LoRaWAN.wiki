@@ -28,6 +28,6 @@ https://github.com/mcci-catena/arduino-lmic/blob/master/examples/ttn-abp/ttn-abp
 - Board per USB an Rechner anschließen
 - in der IDE richtiges Arduino Board auswählen
 - Port auswählen (Port ausgegraut? USB neu einstecken könnte helfen)
-- test sketch öffnen, «Überprüfen» und «Hochladen»
+- Test Sketch öffnen, «Überprüfen» und «Hochladen»
 - Seriellen Monitor öffnen
 - wenn TTN Gateway verfügbar ist: TTN Webseite öffnen und anmelden, device uplink verfolgen (dazu müssen eine App und ein Device registriert werden und die jeweiligen Keys in den Sketch kopiert werden)
