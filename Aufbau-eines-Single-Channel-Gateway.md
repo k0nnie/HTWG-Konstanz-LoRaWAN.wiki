@@ -12,7 +12,8 @@
 [Use Lora Shield and RPi to Build a LoRaWAN Gateway](https://www.instructables.com/id/Use-Lora-Shield-and-RPi-to-Build-a-LoRaWAN-Gateway/)
 
 ### Dokumentation
-[LMIC Library für Arduino](https://github.com/matthijskooijman/arduino-lmic/blob/master/doc/LMiC-v1.5.pdf)
+[LMIC Library für Arduino (älter)](https://github.com/matthijskooijman/arduino-lmic/blob/master/doc/LMiC-v1.5.pdf)
+[LMIC Library für Arduino (neuer)](https://github.com/mcci-catena/arduino-lmic)
 
 ### Nützliche Links
 [Lora Shield Intro von Dragino](http://wiki.dragino.com/index.php?title=Lora_Shield#INTRODUCTION)
