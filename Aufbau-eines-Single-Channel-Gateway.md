@@ -26,6 +26,7 @@ https://github.com/mcci-catena/arduino-lmic/blob/master/examples/ttn-abp/ttn-abp
 ## Erste Schritte
 
 - Arduino IDE öffnen, LMIC Library installieren (Es gibt 2 zur Auswahl. Diese sieht aktueller aus: https://github.com/mcci-catena/arduino-lmic)
+- [Library-Konfigurationen beachten!](https://github.com/mcci-catena/arduino-lmic#configuration)
 - Board per USB an Rechner anschließen
 - in der IDE richtiges Arduino Board auswählen
 - Port auswählen (Port ausgegraut? USB neu einstecken könnte helfen)
