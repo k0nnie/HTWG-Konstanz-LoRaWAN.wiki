@@ -15,7 +15,8 @@ after filling out a form you will be redirected to the newly added Application p
 2. using SDKs https://www.thethingsnetwork.org/docs/applications/sdks.html (z.B. Python, Java oder Go)
 3. using integrations https://www.thethingsnetwork.org/docs/applications/integrations.html (z.B. http integration)
 
-At first glance the Python SDK looks easy and straight forward to use.
+At first glance the Python SDK (with MQTT) looks easy and straight forward to use.
+-> https://www.thethingsnetwork.org/docs/applications/python/ guide to using Python with the TTN
 
 ## deregistering the app
 
