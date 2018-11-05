@@ -59,4 +59,6 @@ https://account.thethingsnetwork.org/legal/privacy-policy
 they collect and share metadata to build statistics - but they claim to not sell any of that.
 also they may log data your browser sends when you access their services through a browser.
 
+Application and devices data is only accessible to you and collaborators you have added to your application.
+
 
