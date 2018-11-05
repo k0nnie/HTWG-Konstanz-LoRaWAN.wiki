@@ -28,16 +28,35 @@ TTN uses the lightweight MQTT protocol that also allows you to send messages to 
 ## deregistering the app (via python)
 https://www.thethingsnetwork.org/docs/applications/python/api-reference.html -> client.unregister() #unregisters the application
 
-## security
+## security and privacy
 https://www.thethingsnetwork.org/docs/network/security.html
 
-Security and Privacy
+### public network - apps/accounts
 The Things Network is a highly secure public network that supports true end-to-end encryption, mitigations against various man-in-the-middle attacks and support for different 128-bit encryption keys for every single end device.
-
-LoRaWAN enforces using AES 128-bit message integrity checks and payload encryption. Payloads are fully encrypted between the Node and the Handler component of the backend. 
 
 User Accounts
 On the public community network, user accounts are stored in the account server. identification via username/mail + password
 
 Applications
 Users can create applications and they can authorize other users access to applications. Applications are identified by a unique Application ID. Each Application has one or more Access Keys to access application data and/or to manage devices.
+
+### LoraWAN
+https://www.thethingsnetwork.org/docs/lorawan/security.html
+LoRaWAN 1.0 specifies a number of security keys: NwkSKey, AppSKey and AppKey. All keys have a length of 128 bits.
+
+* The Network Session Key (NwkSKey)
+* The Application Session Key (AppSKey)
+
+These two session keys (NwkSKey and AppSKey) are unique per device, per session.
+
+Frame Counter - protection against replay attacks by enforcing messages to transmit the correct framecounter.
+
+-> this also leads to having to reset devices when you reset the frame counter (e.g. by restarting)
+
+### Privacy policy 
+https://account.thethingsnetwork.org/legal/privacy-policy
+
+they collect and share metadata to build statistics - but they claim to not sell any of that.
+also they may log data your browser sends when you access their services through a browser.
+
+
