@@ -1,4 +1,4 @@
-## What do we need to know about apps on TTN?
+# What do we need to know about apps on TTN?
 https://www.thethingsnetwork.org/docs/applications/
 Before you can communicate with devices, you will need to add the application to the network and register devices to it.
 
@@ -12,6 +12,6 @@ https://www.thethingsnetwork.org/docs/devices/registration.html
 
 
 
-## Auschecken der App
+## deregistering the app
 
-## Sicherheit/Datenschutz
+## security
