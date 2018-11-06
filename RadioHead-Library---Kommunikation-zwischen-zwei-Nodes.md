@@ -1,5 +1,5 @@
 ## Aufgabe
-Senden und Empfangen von Datenpaketen mithilfe von zwei LoRa-Nodes.
+Senden und Empfangen von Datenpaketen über LoRaWAN mithilfe von zwei LoRa-Nodes.
 ### Warum?
 - Einrichtung eines Repeaters
 - Testen der Funktionsfähigkeit der Shields
