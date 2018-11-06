@@ -62,3 +62,7 @@ also they may log data your browser sends when you access their services through
 Application and devices data is only accessible to you and collaborators you have added to your application.
 
 
+
+how long do they store your data???
+
+
