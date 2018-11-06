@@ -1,8 +1,8 @@
 ## Aufgabe
 Senden und Empfangen von Datenpaketen mithilfe von zwei LoRa-Nodes.
 ### Warum?
-- könnte als Repeater nützlich sein
-- zum Testen der Funktionsfähigkeit der Shields
+- Einrichtung eines Repeaters
+- Testen der Funktionsfähigkeit der Shields
 - Testen von Reichweiten
 
 ## Hardware
