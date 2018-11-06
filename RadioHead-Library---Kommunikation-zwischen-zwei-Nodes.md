@@ -21,7 +21,7 @@ Für unsere Dragino-Shields passt dieser Driver: [RH_RF95](https://www.airspayce
 - in Datei **RH_RF95.cpp** richtige Frequenz angeben: **868.1** MHz (wird gesetzt mit `setFrequency(868.1)`, diesen Wert anpassen)
 - für den Server-Sketch (unverschlüsselt und ohne ACKs) aus den Beispielen `/Arduino/libraries/RadioHead-1.87/RadioHead/examples/rf95/rf95_server/rf95_server.pde` die `led=9` auf anderen Pin umstellen z.B. 8 (9 ist RESET)
 - beim LoRa Shield mit GPS den RESET Knopf **vor** dem Sketch-Upload drücken und **gedrückt halten** bis zum Ende des Uploads ([warum?](http://wiki.dragino.com/index.php?title=Lora/GPS_Shield#I_can.27t_upload_sketch_to_Arduino.2C_shows_.22stk500_not_in_sync.22))
-- für die verschlüsselten Beispiele: in Datei `RadioHead.h` diese Zeile einkommentieren: `#define RH_ENABLE_ENCRYPTION_MODULE` und die Crypto-Bibliothek aus dieser [Sammlung von Crypto-Libraries](http://rweather.github.io/arduinolibs/index.html) installieren 
+- für die verschlüsselten Beispiele: in Datei `RadioHead.h` diese Zeile einkommentieren: `#define RH_ENABLE_ENCRYPTION_MODULE` und die Crypto-Bibliothek aus dieser [ArduinoLibs Cryptographic Library](http://rweather.github.io/arduinolibs/index.html) installieren 
 
 ## Beispiele (alle erfolgreich getestet)
 - [Client](https://www.airspayce.com/mikem/arduino/RadioHead/rf95_client_8pde-example.html) und [Server](https://www.airspayce.com/mikem/arduino/RadioHead/rf95_server_8pde-example.html) unverschlüsselt
