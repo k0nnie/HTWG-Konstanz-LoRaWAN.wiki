@@ -23,7 +23,7 @@ Für unsere Dragino-Shields passt dieser Driver: [RH_RF95](https://www.airspayce
 - beim LoRa Shield mit GPS den RESET Knopf **vor** dem Sketch-Upload drücken und **gedrückt halten** bis zum Ende des Uploads ([warum?](http://wiki.dragino.com/index.php?title=Lora/GPS_Shield#I_can.27t_upload_sketch_to_Arduino.2C_shows_.22stk500_not_in_sync.22))
 - für die verschlüsselten Beispiele: in Datei `RadioHead.h` diese Zeile einkommentieren: `#define RH_ENABLE_ENCRYPTION_MODULE` und die Crypto-Bibliothek aus dieser [Sammlung von Crypto-Libraries](http://rweather.github.io/arduinolibs/index.html) installieren 
 
-## Beispiele
+## Beispiele (alle erfolgreich getestet)
 - [Client](https://www.airspayce.com/mikem/arduino/RadioHead/rf95_client_8pde-example.html) und [Server](https://www.airspayce.com/mikem/arduino/RadioHead/rf95_server_8pde-example.html) unverschlüsselt
 - [Client](https://www.airspayce.com/mikem/arduino/RadioHead/rf95_encrypted_client_8pde-example.html) und [Server](https://www.airspayce.com/mikem/arduino/RadioHead/rf95_encrypted_server_8pde-example.html) verschlüsselt
 - [Client](https://www.airspayce.com/mikem/arduino/RadioHead/rf95_reliable_datagram_client_8pde-example.html) und [Server](https://www.airspayce.com/mikem/arduino/RadioHead/rf95_reliable_datagram_server_8pde-example.html) auf Vollständigkeit geprüft (ACKs)
