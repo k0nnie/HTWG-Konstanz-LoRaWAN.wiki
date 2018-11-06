@@ -1,7 +1,7 @@
 ## Aufgabe
-Senden und Empfangen von Datenpaketen von einem zum anderen LoRa-Node.
+Senden und Empfangen von Datenpaketen mithilfe von zwei LoRa-Nodes.
 ### Warum?
-Könnte als Repeater nützlich sein.
+Könnte als Repeater nützlich sein und zum Testen der Funktionsfähigkeit der Shields.
 
 ## Hardware
 - 2 LoRa Shields mit Antennen
@@ -9,14 +9,13 @@ Könnte als Repeater nützlich sein.
 - USB-Kabel
 
 ## Software
-[RadioHead Library Dokumentation](https://www.airspayce.com/mikem/arduino/RadioHead/)
-Genauer dieser Driver: [RH_RF95](https://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html)  
+[RadioHead Library Dokumentation](https://www.airspayce.com/mikem/arduino/RadioHead/)  
+Für unsere Dragino-Shields passt dieser Driver: [RH_RF95](https://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html)  
 - Für Semtech SX1276/77/78/79. Unterstützt Long Range (LoRa), FSK/GFSK/OOK (noch) nicht unterstützt
-- Driver zum Senden und Empfangen von unadressierten, unsicheren/unzuverlässigen  Datenpaketen über einen LoRa-fähigen Radio-Transceiver (mehr Details [hier](https://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html#details)).
+- Driver zum Senden und Empfangen von unadressierten, unsicheren/unzuverlässigen Datenpaketen über einen LoRa-fähigen Radio-Transceiver (mehr Details [hier](https://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html#details)).
 
 ## Hinweise
-- zur Installation [aktuelle Library-Version 1.87 als zip](http://www.airspayce.com/mikem/arduino/RadioHead/RadioHead-1.87.zip) downloaden und in arduino library Ordner verschieben (`/Arduino/libraries/`)
-- evtl. Datei **RH_RF95.cpp** anpassen:
-- richtige Frequenz angeben: **868.1** MHz (wird gesetzt mit `setFrequency(868.1)`, diesen Wert in der Datei anpassen)
+- zur Installation [aktuelle Library-Version 1.87 als zip](http://www.airspayce.com/mikem/arduino/RadioHead/RadioHead-1.87.zip) downloaden, entpacken und ersten Unterordner _RadioHead_ in arduino library Ordner verschieben (`/Arduino/libraries/`)
+- in Datei **RH_RF95.cpp** richtige Frequenz angeben: **868.1** MHz (wird gesetzt mit `setFrequency(868.1)`, diesen Wert anpassen)
 - wenn man Beispiel-Sketches verwendet, für alle Server-Sketches `/Arduino/libraries/RadioHead-1.87/RadioHead/examples/rf95/rf95_server` die `led=9` auf anderen Pin umstellen z.B. 8 (9 ist RESET)
-- beim LoRa Shield mit GPS den RESET Knopf **vor** dem Sketch-Upload drücken und **gedrückt halten** bis zum Ende des Uploads
+- beim LoRa Shield mit GPS den RESET Knopf **vor** dem Sketch-Upload drücken und **gedrückt halten** bis zum Ende des Uploads ([warum?](http://wiki.dragino.com/index.php?title=Lora/GPS_Shield#I_can.27t_upload_sketch_to_Arduino.2C_shows_.22stk500_not_in_sync.22))
