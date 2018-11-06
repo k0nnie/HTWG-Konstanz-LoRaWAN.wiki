@@ -11,7 +11,7 @@ Senden und Empfangen von Datenpaketen mithilfe von zwei LoRa-Nodes.
 - USB-Kabel
 
 ## Software
-Die [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) bietet Low-Level-Zugriff auf eine Reihe von verschiedenen Paketfunkgeräten und anderen paketierten Nachrichtentransporten  
+Die [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) bietet Low-Level-Zugriff auf eine Reihe von verschiedenen Paketfunkgeräten und anderen paketierten Nachrichtentransporten.  
 Für unsere Dragino-Shields passt dieser Driver: [RH_RF95](https://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html)  
 - Für Semtech SX1276/77/78/79. Unterstützt Long Range (LoRa), FSK/GFSK/OOK (noch) nicht unterstützt
 - Driver zum Senden und Empfangen von unadressierten, **unverschlüsselten** und ggf. **unvollständigen** Datenpaketen über einen LoRa-fähigen Radio-Transceiver (mehr Details [hier](https://www.airspayce.com/mikem/arduino/RadioHead/classRH__RF95.html#details)).
