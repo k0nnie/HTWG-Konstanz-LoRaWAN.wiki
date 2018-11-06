@@ -17,3 +17,4 @@ Genauer dieser Driver: [RH_RF95](https://www.airspayce.com/mikem/arduino/RadioHe
 - evtl. Datei **RH_RF95.cpp** anpassen:
 - richtige Frequenz angeben: **868.1** MHz (wird gesetzt mit `setFrequency(868.1)`, diesen Wert in der Datei anpassen)
 - wenn man Beispiel-Sketches verwendet, für alle Server-Sketches `/Arduino/libraries/RadioHead-1.87/RadioHead/examples/rf95/rf95_server` die `led=9` auf anderen Pin umstellen z.B. 8 (9 ist RESET)
+- beim LoRa Shield mit GPS den RESET Knopf **vor** dem Sketch-Upload drücken und **gedrückt halten** bis zum Ende des Uploads
