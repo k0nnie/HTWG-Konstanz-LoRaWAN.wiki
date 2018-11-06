@@ -1,5 +1,7 @@
 ## Aufgabe
 Senden und Empfangen von Datenpaketen von einem zum anderen LoRa-Node.
+### Warum?
+Könnte als Repeater nützlich sein.
 
 ## Hardware
 - 2 LoRa Shields mit Antennen
