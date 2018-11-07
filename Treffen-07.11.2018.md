@@ -20,6 +20,6 @@ Vorstellung TTN
 
 Was ist zu tun bis nächste Woche?
 - Gateway bauen (Steven und Konstanze)
-- Integration von Daten ()
+- Integration von Daten (Max und Nicolai)
 - Beispieldaten von Sensoren bekommen (Gateway-Besitzer kontaktieren oder mit Laptop Mikrofondaten aufzeichnen, verschiedene Lautstärken)
 - Roadmap und Design-Dokument (Steven)
