@@ -10,7 +10,7 @@ The (virtual) device we created is able to simulate up and downlinks.
 
 We then used a free online service that allows you to receive requests like GET, POST, PUT, etc. and we were able to see the messages sent from our device.
 
-A message with body "12 34" when received looks like this:
+A message with payload "12 34" when received looks like this:
 
 HEADERS
 host: postb.in
