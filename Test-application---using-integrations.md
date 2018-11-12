@@ -35,3 +35,4 @@ downlink_url: https://integrations.thethingsnetwork.org/ttn-eu/api/v2/down/htwg-
 note that the raw payloed "EjQ=" is base64 encoded and the byte representation of that string is:
 0001 0010 0011 0100  (="1 2 3 4" in decimal)
 
+https://github.com/JeeWeetje/ttn-azure-workshop/blob/master/TheThingsNetwork.md
