@@ -17,3 +17,6 @@ MISO: (magenta) iC880a 15 - RPi 21
 SPI CLK: (grau) iC880a 14 - RPi 19  
 Reset: (weiß) iC880a 13 - RPi 24  
 
+# Nützliches
+- [iC880A Datasheet](https://wireless-solutions.de/downloads/Radio-Modules/iC880A/iC880A_Datasheet_V1_0.pdf)
+- [iC880A-SPI QuickStartGuide](https://wireless-solutions.de/downloads/Radio-Modules/iC880A/iC880A-SPI_QuickStartGuide.pdf)
