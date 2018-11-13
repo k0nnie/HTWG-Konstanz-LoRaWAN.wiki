@@ -10,7 +10,7 @@
 # Aufbau
 
 Ground: iC880a 22 - RPi 9  
-5V: iC880a 21 - RPi 2
+5V: iC880a 21 - RPi 2  
 NSS: (grün) iC880a 17 - RPi 22  
 MOSI: (blau) iC880a 16 - RPi 23  
 MISO: (magenta) iC880a 15 - RPi 21  
