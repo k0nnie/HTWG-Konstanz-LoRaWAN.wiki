@@ -36,3 +36,5 @@ note that the raw payloed "EjQ=" is base64 encoded and the byte representation o
 0001 0010 0011 0100  (="1 2 3 4" in decimal)
 
 https://github.com/JeeWeetje/ttn-azure-workshop/blob/master/TheThingsNetwork.md
+
+https://www.mbmltd.co.uk/connecting-ttn-azure-functions/
