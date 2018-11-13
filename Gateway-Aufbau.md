@@ -6,3 +6,13 @@
 [Videoanleitung von Jan. 2017](https://www.youtube.com/watch?v=ZFVA6cQyheY)  
 
 [TTN gateway configuration](https://github.com/TheThingsNetwork/gateway-conf)  
+
+# Aufbau
+
+Ground: iC880a 22 - RPi 9
+5V: iC880a 21 - RPi 2
+NSS: (grün) iC880a 17 - RPi 22  
+MOSI: (blau) iC880a 16 - RPi 23  
+MISO: (magenta) iC880a 15 - RPi 21  
+SPI CLK: (grau) iC880a 14 - RPi 19  
+Reset: (weiß) iC880a 13 - RPi 24  
