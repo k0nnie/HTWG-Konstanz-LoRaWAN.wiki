@@ -64,6 +64,3 @@ Application and devices data is only accessible to you and collaborators you hav
 
 
 how long do they store your data???
-
-
-X4>8g6m?
