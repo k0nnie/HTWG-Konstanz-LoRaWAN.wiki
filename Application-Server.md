@@ -1,7 +1,7 @@
-https://portal.bw-cloud.org/project/
-Über bw-cloud eine VM mit 2GB RAM, 1 CPU und 12GB Festplattenspeicher angelegt
-Zugang erfolgt über SSH, username:ubuntu (z.B. mit PuTTY)
+https://portal.bw-cloud.org/project/  
+Über bw-cloud eine VM mit 2GB RAM, 1 CPU und 12GB Festplattenspeicher angelegt  
+Zugang erfolgt über SSH, username:ubuntu (z.B. mit PuTTY)  
 
 
-python3 receiver.py zum Ausführen der Serverdatei, um die Nachrichten der TTN devices zu empfangen
+python3 receiver.py zum Ausführen der Serverdatei, um die Nachrichten der TTN devices zu empfangen  
 
