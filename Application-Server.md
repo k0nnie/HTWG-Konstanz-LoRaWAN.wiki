@@ -5,4 +5,4 @@ Zugang erfolgt über SSH, username:ubuntu (z.B. mit PuTTY)
 
 python3 receiver.py zum Ausführen der Serverdatei, um die Nachrichten der TTN devices zu empfangen  
 screen um den Prozess im Hintergrund laufen zu lassen, unabhängig der SSH Session  
-
+ps aux | grep receiver um Prozess Id zu finden 
