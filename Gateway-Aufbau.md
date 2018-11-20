@@ -18,6 +18,8 @@
 | SPI CLK (grau) | 14 | 19 |
 | Reset (weiß) | 13 | 24 |
 
+- Vorbereitung RPi: [DietPi](https://dietpi.com/) Installation
+
 # Nützliches
 - [iC880A Datasheet](https://wireless-solutions.de/downloads/Radio-Modules/iC880A/iC880A_Datasheet_V1_0.pdf)
 - [iC880A-SPI QuickStartGuide](https://wireless-solutions.de/downloads/Radio-Modules/iC880A/iC880A-SPI_QuickStartGuide.pdf)
