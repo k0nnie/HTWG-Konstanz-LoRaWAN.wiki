@@ -14,3 +14,9 @@ Welche Sensoren brauchen wir?
 * das LoRa-Shield scheint das Signal zusätzlich abzuschwächen (evtl. weitere Stromquelle für Sensor nötig); könnte aber auch am billigen Mikrofon liegen
 
 Fazit: wir brauchen empfindlichere Mikrofone
+
+## Zu Bestellen
+* Mikrofon-Sensoren
+* evtl. Teile für Paxcounter
+* Stromversorgung je Node (Batteriefach + Batterien?)
+* unscheinbare Hülle, die die Empfindlichkeit des Mikrofon-Sensors nicht stört
