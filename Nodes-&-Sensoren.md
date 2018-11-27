@@ -1,15 +1,15 @@
 ## Recherche
 
 Welche Sensoren brauchen wir?
-1. Lautstärkesensor
+#### 1. Lautstärkesensor
 * [von Grove](https://www.reichelt.de/arduino-grove-lautstaerkesensor-grv-loudness-p191192.html?&trstct=pol_15)
 * [Liste vieler Mikrophone](https://www.digikey.de/products/de/development-boards-kits-programmers/evaluation-and-demonstration-boards-and-kits/787?k=microphone&pkeyword=&sf=0&FV=ffe00313&quantity=&ColumnSort=0&page=1&pageSize=25)
 * [Electret Microphone Amplifier - MAX9814 with Auto Gain Control](https://www.adafruit.com/product/1713)
-2. WiFi Counter
+#### 2. WiFi Counter
 * [Build a People Counter for $30 Using an ESP8266 and NodeMCU](https://ubidots.com/blog/build-a-people-counter-with-an-esp8266-nodemcu-and-ubidots/)
 * [TTN Diskussion zum Paxcounter](https://www.thethingsnetwork.org/forum/t/wifi-ble-paxcounter-project-with-esp32-boards/13175)
 * [Github Repo zum ESP32-Paxcounter](https://github.com/cyberman54/ESP32-Paxcounter)
-3. Ultraschallsensor HC-SR04
+#### 3. Ultraschallsensor HC-SR04
 * Ultraschallsensoren auf der Treppe der Mensa anbringen (2 mal 4 Sensoren messen Abstände)
 
 Bestandteile:
@@ -22,12 +22,12 @@ Bestandteile:
 * nur durch Anpusten konnte eine Reaktion abgelesen werden  
 * das LoRa-Shield scheint das Signal zusätzlich abzuschwächen (evtl. weitere Stromquelle für Sensor nötig); könnte aber auch am billigen Mikrofon liegen
 
-Fazit: wir brauchen empfindlichere Mikrofone
+Fazit: Wir brauchen empfindlichere Mikrofone.
 
 ## Test mit Ultraschallsensor
 * [Sketch zu HC-SR04](https://funduino.de/nr-10-entfernung-messen)  
 
-Fazit: Ultraschallsensor funktioniert u.A. nach zuverlässiger als das Mikrofon
+Fazit: Ultraschallsensor funktioniert u.A. nach zuverlässiger als das Mikrofon, aber die Standorte und Ausrichtungen müssen klug gewählt werden.
 
 ## Bestandsaufnahme
 * 2 Dragino LoRa Shield v95
