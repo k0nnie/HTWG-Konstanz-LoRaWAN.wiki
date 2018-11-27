@@ -9,8 +9,8 @@
 + [2018.11.14](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/2018.11.14-Treffen)
 + [2018.11.21](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/2018.11.21-Treffen)
 + [2018.11.28](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/2018.11.28-Treffen)
-
 </details>
+
 
 <details open>
 <summary>Dokumentation der Umsetzung</summary>
@@ -18,8 +18,8 @@
 + [Application Server](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Application-Server)
 + [Nodes und Sensoren](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Nodes-&-Sensoren)
 + [Gateway Aufbau](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Gateway-Aufbau)
-
 </details>
+
 
 <details>
 <summary>Recherche</summary>
@@ -29,6 +29,7 @@
 + [Single Channel Gateways](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Single-Channel-Gateways)
 + [TTN registration and deregistration: general appserver research](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/TTN-registration-and-deregistration:-general-appserver-research)
 </details>
+
 
 <details>
 <summary>Proof of Concept</summary>
