@@ -26,7 +26,8 @@ Fazit: wir brauchen empfindlichere Mikrofone
 
 ## Test mit Ultraschallsensor
 * [Sketch zu HC-SR04](https://funduino.de/nr-10-entfernung-messen)  
-Fazit: Ultraschallsensor funktioniert zuverlässiger als das Mikrofon
+
+Fazit: Ultraschallsensor funktioniert u.A. nach zuverlässiger als das Mikrofon
 
 ## Bestandsaufnahme
 * 2 Dragino LoRa Shield v95
