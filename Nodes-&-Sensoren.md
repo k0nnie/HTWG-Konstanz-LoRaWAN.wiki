@@ -6,6 +6,8 @@ Welche Sensoren brauchen wir?
 * [Liste vieler Mikrophone](https://www.digikey.de/products/de/development-boards-kits-programmers/evaluation-and-demonstration-boards-and-kits/787?k=microphone&pkeyword=&sf=0&FV=ffe00313&quantity=&ColumnSort=0&page=1&pageSize=25)
 2. WiFi Counter
 * [Build a People Counter for $30 Using an ESP8266 and NodeMCU](https://ubidots.com/blog/build-a-people-counter-with-an-esp8266-nodemcu-and-ubidots/)
+* [TTN Diskussion zum Paxcounter](https://www.thethingsnetwork.org/forum/t/wifi-ble-paxcounter-project-with-esp32-boards/13175)
+* [Github Repo zum ESP32-Paxcounter](https://github.com/cyberman54/ESP32-Paxcounter)
 
 ## Test mit einfachen Mikrofonen
 [Sunfounder Arduino Lesson 24: Microphone Sensor & High-sensitive Voice Sensor](https://www.sunfounder.com/learn/sensor_kit_v1_for_Arduino/lesson-25-microphone-sensor-sensor-kit-v1-for-arduino.html)
@@ -14,6 +16,14 @@ Welche Sensoren brauchen wir?
 * das LoRa-Shield scheint das Signal zusätzlich abzuschwächen (evtl. weitere Stromquelle für Sensor nötig); könnte aber auch am billigen Mikrofon liegen
 
 Fazit: wir brauchen empfindlichere Mikrofone
+
+## Bestandsaufnahme
+* 2 Dragino LoRa Shield v95
+* 2 Dragino LoRa/GPS Shield v95
+* 2 Arduino Uno
+* 1 Arduino Uno R3 (Konstanze)
+* 1 Microphone Sensor, 1 High-sensitive Voice Sensor (Konstanze)
+* 3 USB-Kabel ( 1 x Steven, 2 x Konstanze)
 
 ## Zu Bestellen
 * Mikrofon-Sensoren
