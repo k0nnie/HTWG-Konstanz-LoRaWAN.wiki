@@ -8,6 +8,9 @@
 [TTN gateway configuration](https://github.com/TheThingsNetwork/gateway-conf)  
 
 [Verbindung zu eduroam](https://gist.github.com/chatchavan/3c58511e3d48f478b0c2)
+* für Linux User: sudo apt-get install screen
+* screen /dev/ttyUSB0 115200
+
 
 # Aufbau
 | Beschreibung | iC880a Pin | PRi Pin |
