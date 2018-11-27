@@ -1,4 +1,4 @@
-+ [Home](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki)
+[Home](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki)
 
 <details open>
 <summary>Protokolle zu Treffen</summary>
