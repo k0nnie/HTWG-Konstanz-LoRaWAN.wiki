@@ -38,7 +38,7 @@ Fazit: Ultraschallsensor funktioniert u.A. nach zuverlässiger als das Mikrofon,
 * 3 USB-Kabel ( 1 x Steven, 2 x Konstanze)
 
 ## Zu Bestellen
-* Mikrofon-Sensoren
+* Mikrofon-Sensoren und/oder Ultraschall-Sensoren (Anzahl?)
 * evtl. Teile für Paxcounter
 * Stromversorgung je Node (Batteriefach + Batterien?)
 * unscheinbare Hülle, die die Empfindlichkeit des Mikrofon-Sensors nicht stört
