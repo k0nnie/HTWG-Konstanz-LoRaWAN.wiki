@@ -9,6 +9,9 @@ Welche Sensoren brauchen wir?
 * [TTN Diskussion zum Paxcounter](https://www.thethingsnetwork.org/forum/t/wifi-ble-paxcounter-project-with-esp32-boards/13175)
 * [Github Repo zum ESP32-Paxcounter](https://github.com/cyberman54/ESP32-Paxcounter)
 
+Bestandteile:
+* [ESP32 Überblick](https://www.espressif.com/en/products/hardware/esp32/overview), [Datenblatt](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf)
+* TTN Diskussion zu [The ESP32 microcontroller and SX127x / RFM9x LoRa transceivers](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973) => scheinbar alles Lösungen mit kleinem Display, das wir nicht brauchen
 ## Test mit einfachen Mikrofonen
 [Sunfounder Arduino Lesson 24: Microphone Sensor & High-sensitive Voice Sensor](https://www.sunfounder.com/learn/sensor_kit_v1_for_Arduino/lesson-25-microphone-sensor-sensor-kit-v1-for-arduino.html)
 * beide Mikrofone reagieren sehr unempfindlich auf verschiedene Lautstärken (auch nach Verstärken der Sensibilität)
