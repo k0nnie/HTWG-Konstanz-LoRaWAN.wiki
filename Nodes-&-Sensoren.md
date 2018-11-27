@@ -9,12 +9,13 @@ Welche Sensoren brauchen wir?
 * [Build a People Counter for $30 Using an ESP8266 and NodeMCU](https://ubidots.com/blog/build-a-people-counter-with-an-esp8266-nodemcu-and-ubidots/)
 * [TTN Diskussion zum Paxcounter](https://www.thethingsnetwork.org/forum/t/wifi-ble-paxcounter-project-with-esp32-boards/13175)
 * [Github Repo zum ESP32-Paxcounter](https://github.com/cyberman54/ESP32-Paxcounter)
-3. [Ultraschallsensor HC-SR04](https://funduino.de/nr-10-entfernung-messen)
+3. Ultraschallsensor HC-SR04
 * Ultraschallsensoren auf der Treppe der Mensa anbringen (2 mal 4 Sensoren messen Abstände)
 
 Bestandteile:
 * [ESP32 Überblick](https://www.espressif.com/en/products/hardware/esp32/overview), [Datenblatt](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf)
 * TTN Diskussion zu [The ESP32 microcontroller and SX127x / RFM9x LoRa transceivers](https://www.thethingsnetwork.org/forum/t/big-esp32-sx127x-topic-part-2/11973) => scheinbar alles Lösungen mit kleinem Display, das wir nicht brauchen
+
 ## Test mit einfachen Mikrofonen
 [Sunfounder Arduino Lesson 24: Microphone Sensor & High-sensitive Voice Sensor](https://www.sunfounder.com/learn/sensor_kit_v1_for_Arduino/lesson-25-microphone-sensor-sensor-kit-v1-for-arduino.html)
 * beide Mikrofone reagieren sehr unempfindlich auf verschiedene Lautstärken (auch nach Verstärken der Sensibilität)
@@ -22,6 +23,10 @@ Bestandteile:
 * das LoRa-Shield scheint das Signal zusätzlich abzuschwächen (evtl. weitere Stromquelle für Sensor nötig); könnte aber auch am billigen Mikrofon liegen
 
 Fazit: wir brauchen empfindlichere Mikrofone
+
+## Test mit Ultraschallsensor
+* [Sketch zu HC-SR04](https://funduino.de/nr-10-entfernung-messen)  
+Fazit: Ultraschallsensor funktioniert zuverlässiger als das Mikrofon
 
 ## Bestandsaufnahme
 * 2 Dragino LoRa Shield v95
