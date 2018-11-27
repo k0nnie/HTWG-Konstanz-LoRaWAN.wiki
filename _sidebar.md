@@ -21,7 +21,7 @@
 </details>
 
 
-<details>
+<details open>
 <summary>Recherche</summary>
 
 + [Fertige Gateways](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Fertige-Gateways)
@@ -31,7 +31,7 @@
 </details>
 
 
-<details>
+<details open>
 <summary>Proof of Concept</summary>
 
 + [Aufbau eines Single Channel Gateway](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Aufbau-eines-Single-Channel-Gateway)
