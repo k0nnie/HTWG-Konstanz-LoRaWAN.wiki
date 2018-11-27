@@ -1,6 +1,7 @@
 + [Home](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki)
 
-+ <details>Protokolle zu Treffen
+<details open>
+<summary>Protokolle zu Treffen</summary>
 
     + [2018.10.16](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/2018.10.16-Treffen)
     + [2018.10.23](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/2018.10.23-Treffen)
@@ -11,7 +12,8 @@
 
 </details>
 
-+ <details>Dokumentation der Umsetzung
+<details open>
+<summary>Dokumentation der Umsetzung</summary>
 
     + [Application Server](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Application-Server)
     + [Nodes und Sensoren](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Nodes-&-Sensoren)
@@ -19,7 +21,8 @@
 
 </details>
 
-+ <details>Recherche
+<details>
+<summary>Recherche</summary>
 
     + [Fertige Gateways](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Fertige-Gateways)
     + [rak831 vs ic880a](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/rak831-vs-ic880a)
@@ -27,9 +30,10 @@
     + [TTN registration and deregistration: general appserver research](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/TTN-registration-and-deregistration:-general-appserver-research)
 </details>
 
-+ <details>Proof of Concept
+<details>
+<summary>Proof of Concept</summary>
 
     + [Aufbau eines Single Channel Gateway](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Aufbau-eines-Single-Channel-Gateway)
     + [RadioHead Library - Kommunikation zwischen zwei Nodes](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/RadioHead-Library---Kommunikation-zwischen-zwei-Nodes)
     + [Test application - using integrations](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Test-application---using-integrations)
-</details>
+</details></summary>
