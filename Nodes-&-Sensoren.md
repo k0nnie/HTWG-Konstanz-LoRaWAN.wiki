@@ -9,6 +9,8 @@ Welche Sensoren brauchen wir?
 * [Build a People Counter for $30 Using an ESP8266 and NodeMCU](https://ubidots.com/blog/build-a-people-counter-with-an-esp8266-nodemcu-and-ubidots/)
 * [TTN Diskussion zum Paxcounter](https://www.thethingsnetwork.org/forum/t/wifi-ble-paxcounter-project-with-esp32-boards/13175)
 * [Github Repo zum ESP32-Paxcounter](https://github.com/cyberman54/ESP32-Paxcounter)
+3. [Ultraschallsensor HC-SR04](https://funduino.de/nr-10-entfernung-messen)
+* Ultraschallsensoren auf der Treppe der Mensa anbringen (2 mal 4 Sensoren messen Abstände)
 
 Bestandteile:
 * [ESP32 Überblick](https://www.espressif.com/en/products/hardware/esp32/overview), [Datenblatt](https://www.espressif.com/sites/default/files/documentation/esp32_datasheet_en.pdf)
