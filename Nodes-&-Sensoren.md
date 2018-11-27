@@ -18,7 +18,8 @@ Bestandteile:
 * Ultraschallsensoren auf der Treppe der Mensa anbringen (2 mal 4 Sensoren messen Abstände)
 
 ## Test mit einfachen Mikrofonen
-[Sunfounder Arduino Lesson 24: Microphone Sensor & High-sensitive Voice Sensor](https://www.sunfounder.com/learn/sensor_kit_v1_for_Arduino/lesson-25-microphone-sensor-sensor-kit-v1-for-arduino.html)
+[Sunfounder Arduino Lesson 24: Microphone Sensor & High-sensitive Voice Sensor](https://www.sunfounder.com/learn/sensor_kit_v1_for_Arduino/lesson-25-microphone-sensor-sensor-kit-v1-for-arduino.html)  
+[KY-038 Microphone sound sensor module](http://sensorkit.en.joy-it.net/index.php?title=KY-038_Microphone_sound_sensor_module)
 * beide Mikrofone reagieren sehr unempfindlich auf verschiedene Lautstärken (auch nach Verstärken der Sensibilität)
 * nur durch Anpusten konnte eine Reaktion abgelesen werden  
 * das LoRa-Shield scheint das Signal zusätzlich abzuschwächen (evtl. weitere Stromquelle für Sensor nötig); könnte aber auch am billigen Mikrofon liegen
