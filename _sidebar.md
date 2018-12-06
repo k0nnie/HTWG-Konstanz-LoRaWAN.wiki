@@ -28,6 +28,7 @@
 + [rak831 vs ic880a](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/rak831-vs-ic880a)
 + [Single Channel Gateways](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Single-Channel-Gateways)
 + [TTN registration and deregistration: general appserver research](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/TTN-registration-and-deregistration:-general-appserver-research)
++ [duty cycles & airtime TTN](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/duty-cycle-&-air-time-TTN)
 </details>
 
 
