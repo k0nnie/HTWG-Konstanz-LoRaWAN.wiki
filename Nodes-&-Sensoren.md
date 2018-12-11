@@ -45,3 +45,7 @@ Fazit: Ultraschallsensor funktioniert u.A. nach zuverlässiger als das Mikrofon,
 * evtl. Teile für Paxcounter
 * Stromversorgung je Node (Batteriefach + Batterien?)
 * unscheinbare Hülle, die die Empfindlichkeit des Mikrofon-Sensors nicht stört
+
+
+## Umsetzung
+* evtl. Frequenzen für Channels selbst definieren wegen verschiedenen duty cycles
