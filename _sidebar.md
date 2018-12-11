@@ -9,6 +9,7 @@
 + [2018.11.14](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/2018.11.14-Treffen)
 + [2018.11.21](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/2018.11.21-Treffen)
 + [2018.11.28](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/2018.11.28-Treffen)
++ [2018.12.05](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/2018.12.05-Treffen)
 </details>
 
 
