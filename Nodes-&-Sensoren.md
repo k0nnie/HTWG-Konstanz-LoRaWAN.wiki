@@ -35,15 +35,15 @@ Fazit: Ultraschallsensor funktioniert u.A. nach zuverlässiger als das Mikrofon,
 ## Bestandsaufnahme
 * 2 Dragino LoRa Shield v95
 * 2 Dragino LoRa/GPS Shield v95
-* 2 Arduino Uno
-* 1 Arduino Uno R3 (Konstanze)
-* 1 Microphone Sensor, 1 High-sensitive Voice Sensor (Konstanze)
-* 3 USB-Kabel ( 1 x Steven, 2 x Konstanze)
+* 3 Arduino Uno
+* 1 Arduino Mega
+* 4 USB-Kabel (1 x Steven, 1 x Konstanze, 2 x HTWG)
+* 2 Power Banks
 
 ## Zu Bestellen
 * Mikrofon-Sensoren und/oder Ultraschall-Sensoren (Anzahl?)
 * evtl. Teile für Paxcounter
-* Stromversorgung je Node (Batteriefach + Batterien?)
+* Stromversorgung für 2 Nodes
 * unscheinbare Hülle, die die Empfindlichkeit des Mikrofon-Sensors nicht stört
 
 
