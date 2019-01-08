@@ -52,5 +52,5 @@ Fazit: Ultraschallsensor funktioniert u.A. nach zuverlässiger als das Mikrofon,
 
 ## Fehlersuche
 Nur eines der GPS-Shields konnte erfolgreich Daten an das Gateway schicken. Dies funktioniert mit unserem HTWG-Gateway wie auch mit einem TTN-Gateway mit Standort in Winterthur. Alle anderen Shields konnten sich weder mit dem TTN verbinden, noch Daten an die Gateways schicken. Getestet wurden mehrere Test-Sketches der [Arduino LMIC](https://github.com/matthijskooijman/arduino-lmic) sowie von uns selbst modifizierte Arduino-Dateien.  
-Über die Arduino [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) konnten wir die LoRa-Technologie Dragino Shields erfolgreich testen.  
+Über die Arduino [RadioHead Library](https://www.airspayce.com/mikem/arduino/RadioHead/) konnten wir die LoRa-Technologie der Dragino Shields erfolgreich testen.  
 Die Funktionstüchtigkeit des Gateways konnten wir zum einen durch das eine funktionierende GPS-Shield sowie auch durch die Verwendung von [tcpdump](http://www.tcpdump.org/) bestätigen.
