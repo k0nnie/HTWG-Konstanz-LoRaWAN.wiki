@@ -19,6 +19,7 @@
 + [Application Server](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Application-Server)
 + [Nodes und Sensoren](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Nodes-&-Sensoren)
 + [Gateway Aufbau](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Gateway-Aufbau)
++ [Pycom: Pysense und Lopy4](https://github.com/k0nnie/HTWG-Konstanz-LoRaWAN/wiki/Pycom---Pysense-und-Lopy4)
 </details>
 
 
